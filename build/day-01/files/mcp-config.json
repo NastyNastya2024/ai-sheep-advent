@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "notion": {
+      "type": "http",
+      "url": "https://mcp.notion.com/mcp"
+    },
+    "google-drive": {
+      "type": "http",
+      "url": "https://drivemcp.googleapis.com/mcp/v1"
+    },
+    "apify": {
+      "type": "http",
+      "url": "https://mcp.apify.com?tools=actors,apify/web-search,apify/web-fetch"
+    }
+  }
+}

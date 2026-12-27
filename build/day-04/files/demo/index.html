@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Корзина книжного магазина</title>
+  <link rel="icon" href="data:,">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, sans-serif; background: #f5f5f0; color: #222; }
+    main { max-width: 560px; margin: 40px auto; padding: 24px; background: white; border-radius: 12px; }
+    label { display: block; margin: 16px 0 6px; }
+    input, select, button { font: inherit; padding: 10px; width: 100%; }
+    button { margin-top: 20px; background: #2348a5; color: white; border: 0; border-radius: 6px; cursor: pointer; }
+    .secondary { background: #555; }
+    #error { color: #b42318; min-height: 1.4em; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Корзина книжного магазина</h1>
+    <form id="form" novalidate>
+      <label for="book">Книга</label>
+      <select id="book">
+        <option value="500">Роман — 500 ₽</option>
+        <option value="800">Сборник рассказов — 800 ₽</option>
+      </select>
+      <label for="quantity">Количество</label>
+      <input id="quantity" type="number" min="1" step="1" value="1">
+      <button type="submit">Добавить в корзину</button>
+    </form>
+    <p id="error" role="alert"></p>
+    <p>Товаров: <strong id="count">0</strong></p>
+    <p>Итого: <strong id="total">0</strong> ₽</p>
+    <button id="reset" class="secondary" type="button">Очистить корзину</button>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

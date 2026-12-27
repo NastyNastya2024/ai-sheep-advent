@@ -1,0 +1,170 @@
+{
+  "makenotion/notion-mcp-server": {
+    "full_name": "makenotion/notion-mcp-server",
+    "stars": 4761,
+    "license": "MIT",
+    "archived": false,
+    "pushed_at": "2026-12-18T18:30:48Z",
+    "url": "https://github.com/makenotion/notion-mcp-server"
+  },
+  "apify/apify-mcp-server": {
+    "full_name": "apify/apify-mcp-server",
+    "stars": 22743,
+    "license": "MIT",
+    "archived": false,
+    "pushed_at": "2026-12-27T12:02:58Z",
+    "url": "https://github.com/apify/apify-mcp-server"
+  },
+  "github/github-mcp-server": {
+    "full_name": "github/github-mcp-server",
+    "stars": 35591,
+    "license": "MIT",
+    "archived": false,
+    "pushed_at": "2026-12-24T16:24:22Z",
+    "url": "https://github.com/github/github-mcp-server"
+  },
+  "modelcontextprotocol/servers": {
+    "full_name": "modelcontextprotocol/servers",
+    "stars": 93237,
+    "license": "NOASSERTION",
+    "archived": false,
+    "pushed_at": "2026-12-26T01:33:07Z",
+    "url": "https://github.com/modelcontextprotocol/servers"
+  },
+  "upstash/context7": {
+    "full_name": "upstash/context7",
+    "stars": 67021,
+    "license": "MIT",
+    "archived": false,
+    "pushed_at": "2026-12-25T16:15:26Z",
+    "url": "https://github.com/upstash/context7"
+  },
+  "getsentry/sentry-mcp": {
+    "full_name": "getsentry/toolkit",
+    "stars": 1017,
+    "license": "NOASSERTION",
+    "archived": false,
+    "pushed_at": "2026-12-26T09:04:43Z",
+    "url": "https://github.com/getsentry/toolkit"
+  },
+  "microsoft/playwright-mcp": {
+    "full_name": "microsoft/playwright-mcp",
+    "stars": 41528,
+    "license": "Apache-2.0",
+    "archived": false,
+    "pushed_at": "2026-12-26T00:58:04Z",
+    "url": "https://github.com/microsoft/playwright-mcp"
+  },
+  "crystaldba/postgres-mcp": {
+    "full_name": "crystaldba/postgres-mcp",
+    "stars": 3563,
+    "license": "MIT",
+    "archived": false,
+    "pushed_at": "2026-12-25T07:14:50Z",
+    "url": "https://github.com/crystaldba/postgres-mcp"
+  },
+  "docker/mcp-gateway": {
+    "full_name": "docker/mcp-gateway",
+    "stars": 1673,
+    "license": "MIT",
+    "archived": true,
+    "pushed_at": "2026-11-19T17:01:41Z",
+    "url": "https://github.com/docker/mcp-gateway"
+  },
+  "langchain-ai/langgraph": {
+    "full_name": "langchain-ai/langgraph",
+    "stars": 46869,
+    "license": "MIT",
+    "archived": false,
+    "pushed_at": "2026-12-27T12:17:30Z",
+    "url": "https://github.com/langchain-ai/langgraph"
+  },
+  "run-llama/llama_index": {
+    "full_name": "run-llama/llama_index",
+    "stars": 53412,
+    "license": "MIT",
+    "archived": false,
+    "pushed_at": "2026-12-22T22:04:05Z",
+    "url": "https://github.com/run-llama/llama_index"
+  },
+  "langchain-ai/langchain": {
+    "full_name": "langchain-ai/langchain",
+    "stars": 151250,
+    "license": "MIT",
+    "archived": false,
+    "pushed_at": "2026-12-27T09:36:12Z",
+    "url": "https://github.com/langchain-ai/langchain"
+  },
+  "ollama/ollama": {
+    "full_name": "ollama/ollama",
+    "stars": 191602,
+    "license": "MIT",
+    "archived": false,
+    "pushed_at": "2026-12-27T18:39:36Z",
+    "url": "https://github.com/ollama/ollama"
+  },
+  "chroma-core/chroma": {
+    "full_name": "chroma-core/chroma",
+    "stars": 29959,
+    "license": "Apache-2.0",
+    "archived": false,
+    "pushed_at": "2026-12-25T21:08:18Z",
+    "url": "https://github.com/chroma-core/chroma"
+  },
+  "open-webui/open-webui": {
+    "full_name": "open-webui/open-webui",
+    "stars": 162241,
+    "license": "NOASSERTION",
+    "archived": false,
+    "pushed_at": "2026-12-25T03:42:03Z",
+    "url": "https://github.com/open-webui/open-webui"
+  },
+  "vibrantlabsai/ragas": {
+    "full_name": "vibrantlabsai/ragas",
+    "stars": 16705,
+    "license": "Apache-2.0",
+    "archived": false,
+    "pushed_at": "2026-11-14T03:06:20Z",
+    "url": "https://github.com/vibrantlabsai/ragas"
+  },
+  "explodinggradients/ragas": {
+    "full_name": "vibrantlabsai/ragas",
+    "stars": 16705,
+    "license": "Apache-2.0",
+    "archived": false,
+    "pushed_at": "2026-11-14T03:06:20Z",
+    "url": "https://github.com/vibrantlabsai/ragas"
+  },
+  "n8n-io/n8n": {
+    "full_name": "n8n-io/n8n",
+    "stars": 215731,
+    "license": "NOASSERTION",
+    "archived": false,
+    "pushed_at": "2026-12-27T18:31:44Z",
+    "url": "https://github.com/n8n-io/n8n"
+  },
+  "openai/whisper": {
+    "full_name": "openai/whisper",
+    "stars": 116154,
+    "license": "MIT",
+    "archived": false,
+    "pushed_at": "2026-08-31T17:19:19Z",
+    "url": "https://github.com/openai/whisper"
+  },
+  "browser-use/browser-use": {
+    "full_name": "browser-use/browser-use",
+    "stars": 124497,
+    "license": "MIT",
+    "archived": false,
+    "pushed_at": "2026-12-26T16:58:17Z",
+    "url": "https://github.com/browser-use/browser-use"
+  },
+  "modelcontextprotocol/servers-archived": {
+    "full_name": "modelcontextprotocol/servers-archived",
+    "stars": 306,
+    "license": "MIT",
+    "archived": true,
+    "pushed_at": "2025-05-28T17:57:12Z",
+    "url": "https://github.com/modelcontextprotocol/servers-archived"
+  }
+}

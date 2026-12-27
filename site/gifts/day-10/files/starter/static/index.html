@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Карточка — описания товаров для небольших магазинов</title>
+  <meta name="description" content="Создавайте описания товаров из характеристик и сохраняйте их в одном кабинете.">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="header wrap">
+    <a class="logo" href="/"><span class="logo-mark">К</span> Карточка</a>
+    <nav aria-label="Основная навигация">
+      <a href="#how">Как работает</a>
+      <a href="#pricing">Тариф</a>
+      <a class="button small" href="#workspace">Открыть кабинет</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div>
+        <p class="eyebrow">Для небольших интернет-магазинов</p>
+        <h1>Описания товаров за одну минуту</h1>
+        <p class="lead">Укажите характеристики товара, выберите стиль и получите готовый текст. Все описания сохранятся в вашем кабинете.</p>
+        <div class="actions">
+          <a class="button" href="#workspace">Создать первое описание</a>
+          <a class="button secondary" href="#waitlist">Узнать о запуске</a>
+        </div>
+      </div>
+      <aside class="preview" aria-label="Пример описания">
+        <p class="eyebrow">Пример карточки</p>
+        <h2>Керамическая кружка «Утро»</h2>
+        <p>Кружка из белой керамики объёмом 300 мл с удобной ручкой. Подходит для утреннего кофе и вечернего чая.</p>
+        <div class="tags"><span>300 мл</span><span>Керамика</span><span>Дружелюбный стиль</span></div>
+      </aside>
+    </section>
+
+    <section id="how" class="wrap section">
+      <h2>Как это работает</h2>
+      <div class="steps">
+        <article><span>01</span><h3>Опишите товар</h3><p>Перечислите материал, размер, цвет и другие известные характеристики.</p></article>
+        <article><span>02</span><h3>Выберите стиль</h3><p>Получите дружелюбный, деловой или краткий текст на основе ваших данных.</p></article>
+        <article><span>03</span><h3>Скопируйте результат</h3><p>Проверьте описание и разместите его в каталоге. Текст останется в истории.</p></article>
+      </div>
+    </section>
+
+    <div id="notice" class="notice wrap" role="status" aria-live="polite" hidden></div>
+
+    <section id="workspace" class="wrap section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Рабочее пространство</p>
+          <h2 id="workspace-title">Войдите или создайте аккаунт</h2>
+        </div>
+        <div id="account" hidden>
+          <span id="account-email"></span>
+          <button id="logout" class="button secondary small" type="button">Выйти</button>
+        </div>
+      </div>
+
+      <p id="mode" class="mode" hidden></p>
+
+      <div id="auth-panel" class="card auth">
+        <div class="tabs" role="group" aria-label="Вход или регистрация">
+          <button id="show-register" type="button" class="tab active" aria-pressed="true">Регистрация</button>
+          <button id="show-login" type="button" class="tab" aria-pressed="false">Вход</button>
+        </div>
+        <form id="auth-form">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="shop@example.com">
+          <label for="password">Пароль</label>
+          <input id="password" name="password" type="password" autocomplete="new-password" required minlength="8" maxlength="128">
+          <p class="hint">Не менее 8 символов.</p>
+          <button id="auth-submit" class="button full" type="submit">Создать аккаунт</button>
+        </form>
+      </div>
+
+      <div id="app-panel" hidden>
+        <div class="workspace-grid">
+          <div class="card">
+            <h3>Новое описание</h3>
+            <form id="generate-form">
+              <label for="product">Название товара</label>
+              <input id="product" required minlength="2" maxlength="120" placeholder="Керамическая кружка">
+              <label for="details">Характеристики</label>
+              <textarea id="details" required minlength="10" maxlength="2000" rows="6" placeholder="Белая керамика, объём 300 мл, удобная ручка"></textarea>
+              <label for="tone">Стиль текста</label>
+              <select id="tone">
+                <option value="friendly">Дружелюбный</option>
+                <option value="business">Деловой</option>
+                <option value="concise">Краткий</option>
+              </select>
+              <div class="form-footer">
+                <button id="fill-demo" class="button secondary" type="button">Заполнить примером</button>
+                <button id="generate" class="button" type="submit">Создать описание</button>
+              </div>
+            </form>
+            <p id="usage" class="hint"></p>
+          </div>
+          <div class="card result-card">
+            <h3>Результат</h3>
+            <p id="result" class="result">Здесь появится описание товара.</p>
+            <button id="copy" class="button secondary" type="button" disabled>Скопировать</button>
+          </div>
+        </div>
+
+        <div class="history">
+          <h3>История описаний</h3>
+          <p id="empty" class="hint">Вы пока не создали ни одного описания.</p>
+          <div id="history-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="wrap section two-col">
+      <div class="card">
+        <p class="eyebrow">Тариф</p>
+        <h2>Начните с бесплатного доступа</h2>
+        <p id="pricing-limit">Создавайте описания и храните их в личном кабинете.</p>
+        <p>Расширенный тариф готовится к запуску. Если хотите поддержать проект, оставьте email или перейдите к оплате, когда она станет доступна.</p>
+        <a id="payment-link" class="button" href="#waitlist" hidden target="_blank" rel="noopener noreferrer">Перейти к оплате</a>
+        <a id="payment-wait" class="button secondary" href="#waitlist">Записаться в лист ожидания</a>
+      </div>
+      <div id="waitlist" class="card">
+        <p class="eyebrow">Лист ожидания</p>
+        <h2>Следите за развитием продукта</h2>
+        <p>Оставьте email, чтобы узнать о новых функциях и расширенном тарифе.</p>
+        <form id="waitlist-form">
+          <label for="waitlist-email">Email</label>
+          <input id="waitlist-email" type="email" required maxlength="254" autocomplete="email" placeholder="shop@example.com">
+          <label class="checkbox"><input id="consent" type="checkbox" required> Согласен на сохранение email для связи по поводу продукта</label>
+          <button class="button full" type="submit">Записаться</button>
+        </form>
+        <p id="waitlist-message" class="hint" role="status"></p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer wrap">Карточка — стартовый проект Micro-SaaS. Перед публикацией проверяйте созданные описания.</footer>
+</body>
+</html>

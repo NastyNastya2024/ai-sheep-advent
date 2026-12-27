@@ -1,0 +1,57 @@
+{
+  "day": 2,
+  "short": "10 готовых Skills для Claude Code",
+  "title": "Преврати Claude Code в команду разработчиков",
+  "time": "35 минут",
+  "summary": "Вы установите готовые навыки Claude Code и выполните исправление ошибок, тестирование и документирование проекта с помощью специализированных инструкций.",
+  "files": [
+    {
+      "path": "frontend-designer/SKILL.md",
+      "label": "Frontend Designer — Создаёт современные адаптивные интерфейсы"
+    },
+    {
+      "path": "code-reviewer/SKILL.md",
+      "label": "Code Reviewer — Проверяет качество кода и находит риски"
+    },
+    {
+      "path": "debugger/SKILL.md",
+      "label": "Debugger — Находит и исправляет ошибки"
+    },
+    {
+      "path": "refactoring/SKILL.md",
+      "label": "Refactoring — Улучшает архитектуру и структуру кода"
+    },
+    {
+      "path": "api-builder/SKILL.md",
+      "label": "API Builder — Разрабатывает API и интеграции"
+    },
+    {
+      "path": "test-writer/SKILL.md",
+      "label": "Test Writer — Пишет и запускает автоматические тесты"
+    },
+    {
+      "path": "seo-specialist/SKILL.md",
+      "label": "SEO Specialist — Улучшает поисковую оптимизацию страниц"
+    },
+    {
+      "path": "performance-auditor/SKILL.md",
+      "label": "Performance Auditor — Находит и устраняет причины медленной работы"
+    },
+    {
+      "path": "database-designer/SKILL.md",
+      "label": "Database Designer — Проектирует базы данных и миграции"
+    },
+    {
+      "path": "documentation-writer/SKILL.md",
+      "label": "Documentation Writer — Пишет точную документацию проекта"
+    },
+    {
+      "path": "installation.md",
+      "label": "Инструкция по установке"
+    },
+    {
+      "path": "practice/pricing.py",
+      "label": "Учебный скрипт для практики"
+    }
+  ]
+}

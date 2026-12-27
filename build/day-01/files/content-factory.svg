@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Архитектура контент-завода</title>
+  <desc id="desc">Ассистент получает тему, читает материалы Google Drive, исследует открытые источники через Apify и сохраняет сценарий в Notion для проверки редактором.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="900" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#0f172a" text-anchor="middle">
+    <text x="600" y="58" font-size="34" font-weight="700">Контент-завод: от темы до сценария</text>
+    <text x="600" y="92" font-size="19" fill="#475569">Один запуск ассистента — один готовый к проверке сценарий Reels</text>
+
+    <rect x="350" y="120" width="500" height="86" rx="16" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+    <text x="600" y="155" font-size="24" font-weight="700">1. Вы задаёте тему</text>
+    <text x="600" y="185" font-size="18" fill="#334155">Аудитория, тон бренда, конкуренты</text>
+
+    <path d="M600 206 V246" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+    <rect x="300" y="250" width="600" height="100" rx="16" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+    <text x="600" y="291" font-size="27" font-weight="700">2. AI-ассистент по протоколу MCP</text>
+    <text x="600" y="324" font-size="18" fill="#334155">Claude или Claude Code выполняет промпт контент-агента</text>
+
+    <path d="M600 350 V378 H210 V410" fill="none" stroke="#475569" stroke-width="2.5"/>
+    <path d="M600 378 V410" fill="none" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <path d="M600 378 H990 V410" fill="none" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <path d="M210 400 V410" fill="none" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+    <rect x="40" y="414" width="340" height="180" rx="16" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="210" y="452" font-size="25" font-weight="700">Google Drive MCP</text>
+    <text x="210" y="490" font-size="18">Читает описание бренда</text>
+    <text x="210" y="518" font-size="18">Ищет прежние материалы</text>
+    <text x="210" y="546" font-size="18">Сохраняет исследование</text>
+    <text x="210" y="574" font-size="18">Сохраняет копию сценария</text>
+
+    <rect x="430" y="414" width="340" height="180" rx="16" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+    <text x="600" y="452" font-size="25" font-weight="700">Apify MCP</text>
+    <text x="600" y="490" font-size="18">Ищет открытые источники</text>
+    <text x="600" y="518" font-size="18">Читает сайты конкурентов</text>
+    <text x="600" y="546" font-size="18">Собирает публикации</text>
+    <text x="600" y="574" font-size="18">Даёт идеи для Reels</text>
+
+    <rect x="820" y="414" width="340" height="180" rx="16" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+    <text x="990" y="452" font-size="25" font-weight="700">Notion MCP</text>
+    <text x="990" y="490" font-size="18">Хранит идеи и контент-план</text>
+    <text x="990" y="518" font-size="18">Проверяет дубли тем</text>
+    <text x="990" y="546" font-size="18">Принимает готовый сценарий</text>
+    <text x="990" y="574" font-size="18">Показывает статус материала</text>
+
+    <path d="M210 594 V626 H600 V654" fill="none" stroke="#475569" stroke-width="2.5"/>
+    <path d="M600 594 V654" fill="none" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <path d="M990 594 V626 H600" fill="none" stroke="#475569" stroke-width="2.5"/>
+
+    <rect x="40" y="658" width="1120" height="100" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+    <text x="600" y="690" font-size="21" font-weight="700">3. Статусы карточки в Notion</text>
+    <g font-size="18">
+      <rect x="62" y="706" width="150" height="36" rx="8" fill="#e2e8f0"/>
+      <text x="137" y="730">Идея</text>
+      <path d="M216 724 H246" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+      <rect x="250" y="706" width="180" height="36" rx="8" fill="#ffedd5"/>
+      <text x="340" y="730">Исследование</text>
+      <path d="M434 724 H464" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+      <rect x="468" y="706" width="150" height="36" rx="8" fill="#dbeafe"/>
+      <text x="543" y="730">В работе</text>
+      <path d="M622 724 H652" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+      <rect x="656" y="706" width="180" height="36" rx="8" fill="#ede9fe"/>
+      <text x="746" y="730">На проверке</text>
+      <path d="M840 724 H870" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+      <rect x="874" y="706" width="264" height="36" rx="8" fill="#dcfce7"/>
+      <text x="1006" y="730">Одобрено → Опубликовано</text>
+    </g>
+
+    <path d="M600 758 V786" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <rect x="200" y="790" width="800" height="80" rx="16" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
+    <text x="600" y="822" font-size="23" font-weight="700">4. Вы проверяете сценарий и публикуете ролик</text>
+    <text x="600" y="851" font-size="18" fill="#334155">При сбое агент ставит статус «Ошибка» и записывает причину</text>
+  </g>
+</svg>

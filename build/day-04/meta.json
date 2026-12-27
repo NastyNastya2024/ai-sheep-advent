@@ -1,0 +1,33 @@
+{
+  "day": 4,
+  "short": "10 MCP для разработчика",
+  "title": "Подключи Claude Code к своему рабочему окружению",
+  "time": "40 минут",
+  "summary": "Подключите Claude Code к GitHub, документации и браузеру, чтобы найти и исправить ошибку в проекте.",
+  "files": [
+    {
+      "path": "mcp-catalog.md",
+      "label": "Каталог из 10 MCP с командами установки и примерами"
+    },
+    {
+      "path": "mcp-practice.json",
+      "label": "Конфигурация GitHub, Context7 и Playwright"
+    },
+    {
+      "path": "demo/index.html",
+      "label": "Учебное приложение: страница корзины"
+    },
+    {
+      "path": "demo/app.js",
+      "label": "Учебное приложение: логика корзины"
+    },
+    {
+      "path": "demo/README.md",
+      "label": "Учебное приложение: запуск и ожидаемое поведение"
+    },
+    {
+      "path": "mcp-workflow.svg",
+      "label": "Схема работы с тремя MCP"
+    }
+  ]
+}

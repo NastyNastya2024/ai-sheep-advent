@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Архитектура исследовательского AI-агента</title>
+  <desc id="desc">Семь компонентов архитектуры и восемь этапов работы агента.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="900" fill="#f8fafc"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#0f172a">
+    <text x="50" y="62" font-size="36" font-weight="700">Архитектура исследовательского AI-агента</text>
+    <text x="50" y="98" font-size="20" fill="#475569">Семь компонентов управляют исследованием от вопроса до отчёта</text>
+
+    <rect x="40" y="125" width="1120" height="290" rx="20" fill="#ffffff" stroke="#cbd5e1"/>
+    <g text-anchor="middle">
+      <rect x="440" y="150" width="320" height="88" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+      <text x="600" y="186" font-size="25" font-weight="700">LLM — мозг</text>
+      <text x="600" y="216" font-size="18">Анализирует и принимает решения</text>
+
+      <rect x="65" y="150" width="320" height="88" rx="14" fill="#ede9fe" stroke="#7c3aed"/>
+      <text x="225" y="186" font-size="23" font-weight="700">System Prompt</text>
+      <text x="225" y="216" font-size="18">Инструкции и правила ответа</text>
+
+      <rect x="815" y="150" width="320" height="88" rx="14" fill="#ede9fe" stroke="#7c3aed"/>
+      <text x="975" y="186" font-size="23" font-weight="700">Memory — контекст</text>
+      <text x="975" y="216" font-size="18">Текущие данные и прошлые отчёты</text>
+
+      <rect x="65" y="292" width="245" height="94" rx="14" fill="#e0f2fe" stroke="#0284c7"/>
+      <text x="187" y="330" font-size="23" font-weight="700">Planning</text>
+      <text x="187" y="360" font-size="18">План исследования</text>
+
+      <rect x="340" y="292" width="245" height="94" rx="14" fill="#e0f2fe" stroke="#0284c7"/>
+      <text x="462" y="330" font-size="23" font-weight="700">Tools</text>
+      <text x="462" y="360" font-size="18">Поиск и чтение</text>
+
+      <rect x="615" y="292" width="245" height="94" rx="14" fill="#e0f2fe" stroke="#0284c7"/>
+      <text x="737" y="330" font-size="23" font-weight="700">Execution</text>
+      <text x="737" y="360" font-size="18">Выполнение действий</text>
+
+      <rect x="890" y="292" width="245" height="94" rx="14" fill="#ffedd5" stroke="#ea580c"/>
+      <text x="1012" y="330" font-size="23" font-weight="700">Guardrails</text>
+      <text x="1012" y="360" font-size="18">Ограничения и контроль</text>
+    </g>
+
+    <path d="M 385 194 H 436" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M 815 194 H 764" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M 600 238 V 265 H 187 V 288" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M 462 265 V 288" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M 737 265 V 288" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M 600 265 H 1012 V 288" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <text x="50" y="466" font-size="28" font-weight="700">Рабочий цикл агента</text>
+
+    <g text-anchor="middle">
+      <rect x="40" y="495" width="245" height="110" rx="14" fill="#ffffff" stroke="#64748b"/>
+      <text x="162" y="540" font-size="21" font-weight="700">1. System Instructions</text>
+      <text x="162" y="574" font-size="18">Загрузить инструкции</text>
+
+      <rect x="332" y="495" width="245" height="110" rx="14" fill="#ffffff" stroke="#64748b"/>
+      <text x="454" y="540" font-size="21" font-weight="700">2. User Input</text>
+      <text x="454" y="574" font-size="18">Проверить тему</text>
+
+      <rect x="624" y="495" width="245" height="110" rx="14" fill="#ffffff" stroke="#64748b"/>
+      <text x="746" y="540" font-size="21" font-weight="700">3. Task Planner</text>
+      <text x="746" y="574" font-size="18">Составить план поиска</text>
+
+      <rect x="916" y="495" width="245" height="110" rx="14" fill="#ffffff" stroke="#64748b"/>
+      <text x="1038" y="540" font-size="21" font-weight="700">4. Tool Selection</text>
+      <text x="1038" y="574" font-size="18">Выбрать инструмент</text>
+
+      <rect x="916" y="665" width="245" height="110" rx="14" fill="#ffffff" stroke="#64748b"/>
+      <text x="1038" y="710" font-size="21" font-weight="700">5. Tool Execution</text>
+      <text x="1038" y="744" font-size="18">Найти или прочитать</text>
+
+      <rect x="624" y="665" width="245" height="110" rx="14" fill="#ffffff" stroke="#64748b"/>
+      <text x="746" y="710" font-size="21" font-weight="700">6. Result Analysis</text>
+      <text x="746" y="744" font-size="18">Сравнить и проверить</text>
+
+      <rect x="332" y="665" width="245" height="110" rx="14" fill="#ffffff" stroke="#64748b"/>
+      <text x="454" y="710" font-size="21" font-weight="700">7. Memory</text>
+      <text x="454" y="744" font-size="18">Сохранить контекст</text>
+
+      <rect x="40" y="665" width="245" height="110" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+      <text x="162" y="710" font-size="21" font-weight="700">8. Final Response</text>
+      <text x="162" y="744" font-size="18">Отчёт со ссылками</text>
+    </g>
+
+    <g fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M 285 550 H 328"/>
+      <path d="M 577 550 H 620"/>
+      <path d="M 869 550 H 912"/>
+      <path d="M 1038 605 V 661"/>
+      <path d="M 916 720 H 873"/>
+      <path d="M 624 720 H 581"/>
+      <path d="M 332 720 H 289"/>
+      <path d="M 746 775 V 792 H 1180 V 550 H 1165" stroke-dasharray="6 5"/>
+    </g>
+    <rect x="40" y="810" width="1120" height="58" rx="12" fill="#fff7ed" stroke="#fdba74"/>
+    <text x="600" y="846" text-anchor="middle" font-size="19" fill="#7c2d12">Guardrails на всех этапах: разрешённые инструменты, проверка цитат, лимиты шагов и времени</text>
+  </g>
+</svg>

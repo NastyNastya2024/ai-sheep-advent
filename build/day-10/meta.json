@@ -1,0 +1,93 @@
+{
+  "day": 10,
+  "short": "Свой Micro-SaaS",
+  "title": "Твой первый Micro-SaaS: от идеи до работающего продукта",
+  "time": "40 минут на первую версию; 1–2 недели на проверку спроса и запуск",
+  "summary": "Вы проверите идею, составите PRD и запустите собственный Micro-SaaS с AI, личным кабинетом и базой данных.",
+  "files": [
+    {
+      "path": "validation/competitor-analysis.md",
+      "label": "Шаблон анализа конкурентов"
+    },
+    {
+      "path": "validation/user-interview.md",
+      "label": "Шаблон интервью с пользователями"
+    },
+    {
+      "path": "validation/idea-scoring.xlsx",
+      "label": "Таблица оценки идей с формулами"
+    },
+    {
+      "path": "validation/demand-checklist.md",
+      "label": "Чек-лист проверки спроса"
+    },
+    {
+      "path": "product/prd-template.md",
+      "label": "Шаблон PRD"
+    },
+    {
+      "path": "product/prd-example.md",
+      "label": "Пример заполненного PRD"
+    },
+    {
+      "path": "product/technical-spec.md",
+      "label": "Шаблон технического задания"
+    },
+    {
+      "path": "product/mvp-prompt.txt",
+      "label": "Промпт для генерации MVP"
+    },
+    {
+      "path": "product/development-checklist.md",
+      "label": "Чек-лист разработки"
+    },
+    {
+      "path": "launch/launch-checklist.md",
+      "label": "Чек-лист запуска"
+    },
+    {
+      "path": "launch/landing-and-analytics.md",
+      "label": "Лендинг, аналитика, домен и оплата"
+    },
+    {
+      "path": "unit-economics.xlsx",
+      "label": "Таблица unit economics с формулами"
+    },
+    {
+      "path": "architecture.svg",
+      "label": "Схема архитектуры Micro-SaaS"
+    },
+    {
+      "path": "starter/app.py",
+      "label": "Backend стартового приложения"
+    },
+    {
+      "path": "starter/static/index.html",
+      "label": "Лендинг и кабинет приложения"
+    },
+    {
+      "path": "starter/static/styles.css",
+      "label": "Стили приложения"
+    },
+    {
+      "path": "starter/static/app.js",
+      "label": "Логика интерфейса приложения"
+    },
+    {
+      "path": "starter/test_app.py",
+      "label": "Интеграционные тесты приложения"
+    },
+    {
+      "path": "starter/README.md",
+      "label": "Инструкция по запуску и развёртыванию"
+    },
+    {
+      "path": "starter/.env.example",
+      "label": "Пример настроек приложения"
+    },
+    {
+      "path": "starter/.gitignore",
+      "label": "Исключение секретов и локальных данных из Git"
+    }
+  ]
+}

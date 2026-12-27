@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI SHEEP ADVENT — 10 подарков</title>
+<meta name="description" content="Адвент-календарь AI SHEEP: десять готовых наборов для работы с искусственным интеллектом.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='%23e8d3a2' font-family='serif'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div id="confetti" aria-hidden="true"></div>
+
+<section id="cover" class="view cover" aria-label="Обложка">
+  <div class="cover-blur" aria-hidden="true"></div>
+  <div class="cover-stage">
+    <img class="cover-img" src="assets/cover.jpg" alt="Овца в чёрных наушниках на фоне надписи CITY SHEEP" width="682" height="1024">
+    <div class="cover-action">
+      <a class="btn btn-gold" href="#calendar">Открыть адвент-календарь <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+  <div class="cover-side">
+    <p class="eyebrow">AI SHEEP ADVENT</p>
+    <h1>Десять<br>подарков.<br><em>Один новый<br>уровень.</em></h1>
+    <p>Готовые инструменты, инструкции и практика. Нажмите на любую дверцу с номером от 1 до 10.</p>
+    <a class="btn btn-dark" href="#calendar">Перейти к календарю <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<section id="calendar" class="view calendar" hidden>
+  <header class="topbar">
+    <a class="brand" href="#cover">AI SHEEP <span>ADVENT</span></a>
+    <nav><a href="#cover">Обложка</a></nav>
+  </header>
+  <main class="calendar-main">
+    <div class="calendar-heading">
+      <p class="eyebrow">10 ДНЕЙ · 10 НАБОРОВ</p>
+      <h1>Откройте свой подарок</h1>
+      <p>Нажмите на номер от 1 до 10, чтобы открыть подарок.</p>
+    </div>
+    <div class="cabinet-wrap">
+      <div class="cabinet" id="cabinet" aria-label="Адвент-календарь"></div>
+    </div>
+    <div class="progress-row">
+      <div class="progress" role="progressbar" aria-label="Открытые подарки" aria-valuemin="0" aria-valuemax="10" id="progress"><span></span></div>
+      <span id="progress-text">Открыто 0 из 10</span>
+      <button class="btn btn-gold" id="next-gift" type="button">Открыть подарок 1</button>
+    </div>
+    <div class="gift-list" id="gift-list"></div>
+    <footer class="footer"><span>AI SHEEP ADVENT</span><button type="button" class="link-btn" id="reset">Начать заново</button></footer>
+  </main>
+</section>
+
+<section id="gift" class="view gift" hidden>
+  <header class="topbar">
+    <a class="brand" href="#cover">AI SHEEP <span>ADVENT</span></a>
+    <nav><a href="#calendar">← К календарю</a></nav>
+  </header>
+  <main id="gift-main" class="gift-main"></main>
+</section>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

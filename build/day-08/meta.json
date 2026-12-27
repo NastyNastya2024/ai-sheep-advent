@@ -1,0 +1,53 @@
+{
+  "day": 8,
+  "short": "10 GitHub-проектов для AI",
+  "title": "10 GitHub-проектов, которые должен знать каждый AI-разработчик",
+  "time": "30–40 минут",
+  "summary": "Подборка из десяти AI-проектов с командами установки, примерами и условиями лицензий, а также три ресурса для начинающих.",
+  "files": [
+    {
+      "path": "ai-github-catalog.md",
+      "label": "Каталог GitHub-проектов с командами установки"
+    },
+    {
+      "path": "examples/01-langgraph.py",
+      "label": "Пример использования LangGraph"
+    },
+    {
+      "path": "examples/02-llama-index.py",
+      "label": "Пример использования LlamaIndex"
+    },
+    {
+      "path": "examples/03-langchain.py",
+      "label": "Пример использования LangChain"
+    },
+    {
+      "path": "examples/04-ollama.sh",
+      "label": "Пример использования Ollama"
+    },
+    {
+      "path": "examples/05-chroma.py",
+      "label": "Пример использования Chroma"
+    },
+    {
+      "path": "examples/06-open-webui.sh",
+      "label": "Пример использования Open WebUI"
+    },
+    {
+      "path": "examples/07-ragas.py",
+      "label": "Пример использования Ragas"
+    },
+    {
+      "path": "examples/08-n8n.sh",
+      "label": "Пример использования n8n"
+    },
+    {
+      "path": "examples/09-whisper.py",
+      "label": "Пример использования Whisper"
+    },
+    {
+      "path": "examples/10-browser-use.py",
+      "label": "Пример использования browser-use"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "day": 6,
+  "short": "Готовый CLAUDE.md",
+  "title": "Файл, который научит Claude Code понимать твой проект",
+  "time": "10 минут",
+  "summary": "Создайте CLAUDE.md для своего проекта и проверьте, что Claude Code учитывает его правила.",
+  "files": [
+    {
+      "path": "CLAUDE.react-typescript.md",
+      "label": "Шаблон CLAUDE.md — React + TypeScript"
+    },
+    {
+      "path": "CLAUDE.nextjs.md",
+      "label": "Шаблон CLAUDE.md — Next.js"
+    },
+    {
+      "path": "CLAUDE.python-fastapi.md",
+      "label": "Шаблон CLAUDE.md — Python + FastAPI"
+    },
+    {
+      "path": "CLAUDE.postgresql.md",
+      "label": "Шаблон CLAUDE.md — Проект с PostgreSQL"
+    },
+    {
+      "path": "instructions.md",
+      "label": "Инструкция по использованию шаблонов"
+    },
+    {
+      "path": "claude-md-scopes.svg",
+      "label": "Схема уровней инструкций CLAUDE.md"
+    }
+  ]
+}

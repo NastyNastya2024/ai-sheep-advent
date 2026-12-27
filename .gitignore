@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+node_modules/
+.venv/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.sqlite
+*.sqlite3
+*.db
+build/day-*/files/**/output/
+build/day-09/files/output/
