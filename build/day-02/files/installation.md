@@ -1,97 +1,26 @@
-# Установка Skills в Claude Code
+# Установка навыков GEO и SEO
 
-## Что установить
+Каждый навык — папка с файлом `SKILL.md`. Имя папки совпадает с полем `name`.
 
-Каждый навык — отдельная папка с файлом `SKILL.md`. Имя папки совпадает с полем `name`. Устанавливайте папку целиком и сохраняйте точное имя файла заглавными буквами.
+## Один проект
 
-## Установка в один проект
-
-Подходит для командной работы: папку `.claude/skills` можно добавить в репозиторий.
-
-1. Распакуйте скачанный архив. Если вы скачали отдельные файлы, разложите их по папкам с именами навыков.
-2. Откройте терминал в корне своего проекта.
-3. Укажите путь к папке, внутри которой лежат папки навыков. Например, если архив распакован в `~/Downloads/day-02`, проверьте расположение командой `ls`.
+Распакуйте архив. В примере материалы лежат в `~/Downloads/day-02/files`.
 
 ```bash
-SKILLS_SRC="$HOME/Downloads/day-02"
-ls "$SKILLS_SRC"
-```
-
-Если внутри есть вложенная папка `files`, добавьте её к пути: `SKILLS_SRC="$HOME/Downloads/day-02/files"`.
-
-4. Скопируйте три навыка для практического задания:
-
-```bash
+SKILLS_SRC="$HOME/Downloads/day-02/files"
 mkdir -p .claude/skills
-for skill in debugger test-writer documentation-writer; do
-  if [ -e ".claude/skills/$skill" ]; then
-    echo "Пропущено: .claude/skills/$skill уже существует"
-  else
-    cp -R "$SKILLS_SRC/$skill" .claude/skills/
-  fi
+for skill in master-geo-aeo-audit website-crawler-audit technical-seo-audit llm-crawler-optimizer structured-data-optimizer answer-first-content geo-entity-optimization ai-citation-optimizer content-gap-analyzer internal-linking-optimizer authority-trust-audit geo-visibility-audit ai-search-visibility-tracker; do
+  cp -R "$SKILLS_SRC/$skill" .claude/skills/
 done
 ```
 
-Чтобы установить все десять навыков:
+Скрипт аудита и учебный сайт можно оставить рядом с проектом:
 
 ```bash
-mkdir -p .claude/skills
-for skill in frontend-designer code-reviewer debugger refactoring api-builder test-writer seo-specialist performance-auditor database-designer documentation-writer; do
-  if [ -e ".claude/skills/$skill" ]; then
-    echo "Пропущено: .claude/skills/$skill уже существует"
-  else
-    cp -R "$SKILLS_SRC/$skill" .claude/skills/
-  fi
-done
+cp "$SKILLS_SRC/audit.py" .
+cp -R "$SKILLS_SRC/practice-site" .
 ```
 
-## Установка для всех проектов
+В Claude Code выполните `/skills`. Если нового навыка нет, выполните `/reload-skills`.
 
-Скопируйте нужные папки в домашний каталог:
-
-```bash
-mkdir -p ~/.claude/skills
-cp -R "$SKILLS_SRC/debugger" ~/.claude/skills/
-```
-
-Перед копированием проверьте, нет ли там навыка с таким же именем. Если личный и проектный навыки называются одинаково, Claude Code использует личный.
-
-## Windows PowerShell
-
-```powershell
-$SkillsSrc = "$HOME\Downloads\day-02"
-New-Item -ItemType Directory -Force -Path ".claude\skills" | Out-Null
-Copy-Item -Recurse -Path "$SkillsSrc\debugger" -Destination ".claude\skills\"
-```
-
-## Проверка
-
-Запустите `claude` в корне проекта и выполните:
-
-```text
-/skills
-```
-
-Затем вызовите навык:
-
-```text
-/debugger Найди причину ошибки в pricing.py и исправь её.
-```
-
-Можно описать задачу обычными словами: «Напиши тесты для pricing.py». Claude выберет подходящий навык по его описанию.
-
-## Если навык не работает
-
-| Проблема | Решение |
-| --- | --- |
-| Навыка нет в `/skills` | Проверьте путь: правильный вариант — `.claude/skills/debugger/SKILL.md`. Частая ошибка — лишняя вложенная папка или имя `skill.md` |
-| Навык только что скопирован | Выполните `/reload-skills` или перезапустите Claude Code |
-| Claude не выбирает навык сам | Вызовите его вручную через `/debugger` или уточните описание в поле `description` |
-| Запускается другая версия | Проверьте одноимённые папки в проекте и в `~/.claude/skills` |
-| Навык нужен в облачной сессии | Добавьте проектную папку навыка в репозиторий: локальные личные навыки туда не передаются |
-
-## Обновление и удаление
-
-Перед обновлением сохраните свои изменения в навыке. Затем замените папку новой версией. Для удаления удалите только папку ненужного навыка из `.claude/skills` или `~/.claude/skills`.
-
-Официальная документация: [Claude Code Skills](https://code.claude.com/docs/en/skills).
+Для первой проверки вызовите навык вручную: `/master-geo-aeo-audit practice-site`.

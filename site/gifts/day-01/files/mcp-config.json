@@ -11,6 +11,14 @@
     "apify": {
       "type": "http",
       "url": "https://mcp.apify.com?tools=actors,apify/web-search,apify/web-fetch"
+    },
+    "piratex": {
+      "type": "http",
+      "url": "https://piratex.ai/api/mcp"
+    },
+    "vidiq": {
+      "type": "http",
+      "url": "https://mcp.vidiq.com/mcp"
     }
   }
 }

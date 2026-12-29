@@ -34,6 +34,16 @@
     </a>`;
   })).join('');
 
+  $('#desk-gifts').innerHTML = Array.from({length: 10}, (_, i) => {
+    const n = i + 1;
+    const title = DATA[i]?.short || '';
+    const edge = i % 5 === 0 ? ' edge-left' : i % 5 === 4 ? ' edge-right' : '';
+    return `<a class="desk-gift${edge}" href="#day-${n}" data-day="${n}" aria-label="Подарок ${n}: ${esc(title)}">
+      <span class="desk-box" aria-hidden="true" style="background-position:${i % 5 * 25}% ${i < 5 ? 0 : 100}%"></span>
+      <span class="gift-tip" aria-hidden="true">${esc(title)}</span>
+    </a>`;
+  }).join('');
+
   let toastTimer;
   function toast(msg) {
     const t = $('#toast');
@@ -246,6 +256,11 @@
     });
     $$('.content table', main).forEach(t => {
       const w=document.createElement('div'); w.className='table-wrap'; t.parentNode.insertBefore(w,t); w.appendChild(t);
+      const heads = $$('thead th', t).map(th => th.textContent.trim());
+      if (heads.length > 2) {
+        t.classList.add('stack');
+        $$('tbody tr', t).forEach(tr => [...tr.children].forEach((td, i) => { td.dataset.label = heads[i] || ''; }));
+      }
     });
     $('#done').addEventListener('change', e => {
       try { localStorage.setItem(KEY+'-done-'+n, e.target.checked?'1':'0'); } catch(_){}

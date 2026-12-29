@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" role="img" aria-labelledby="title desc">
+  <title id="title">Семь инструментов монтажа Reels</title>
+  <desc id="desc">Семь инструментов вокруг нейросети: yt-dlp, Remotion, Piratex MCP, Whisper, vidIQ MCP, FFmpeg и HyperFrames.</desc>
+  <rect width="1200" height="920" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#0f172a" text-anchor="middle">
+    <text x="600" y="52" font-size="32" font-weight="700">Монтаж Reels: семь инструментов</text>
+    <text x="600" y="86" font-size="18" fill="#475569">Нейросеть пишет сценарий и команды, ролик собирают эти программы</text>
+
+    <rect x="40" y="120" width="350" height="150" rx="16" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="215" y="168" font-size="26" font-weight="700">yt-dlp</text>
+    <text x="215" y="202" font-size="18">Референсы</text>
+    <text x="215" y="232" font-size="16" fill="#475569">Свой или разрешённый ролик</text>
+
+    <rect x="425" y="120" width="350" height="150" rx="16" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+    <text x="600" y="168" font-size="26" font-weight="700">Remotion</text>
+    <text x="600" y="202" font-size="18">Видео</text>
+    <text x="600" y="232" font-size="16" fill="#475569">Ролик из шаблона</text>
+
+    <rect x="810" y="120" width="350" height="150" rx="16" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+    <text x="985" y="168" font-size="26" font-weight="700">Piratex MCP</text>
+    <text x="985" y="202" font-size="18">Тренды</text>
+    <text x="985" y="232" font-size="16" fill="#475569">Reels и TikTok выше обычного</text>
+
+    <rect x="40" y="300" width="350" height="150" rx="16" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+    <text x="215" y="348" font-size="26" font-weight="700">Whisper</text>
+    <text x="215" y="382" font-size="18">Субтитры</text>
+    <text x="215" y="412" font-size="16" fill="#475569">Речь и таймкоды</text>
+
+    <rect x="425" y="300" width="350" height="150" rx="16" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+    <text x="600" y="358" font-size="26" font-weight="700">Любая нейросеть</text>
+    <text x="600" y="394" font-size="17" fill="#334155">Сценарий и команды</text>
+
+    <rect x="810" y="300" width="350" height="150" rx="16" fill="#fdf2f8" stroke="#db2777" stroke-width="2"/>
+    <text x="985" y="348" font-size="26" font-weight="700">vidIQ MCP</text>
+    <text x="985" y="382" font-size="18">Аналитика</text>
+    <text x="985" y="412" font-size="16" fill="#475569">Каналы, ролики, заголовки</text>
+
+    <rect x="230" y="480" width="350" height="150" rx="16" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+    <text x="405" y="528" font-size="26" font-weight="700">FFmpeg</text>
+    <text x="405" y="562" font-size="18">Нарезка</text>
+    <text x="405" y="592" font-size="16" fill="#475569">Обрезка, склейка, субтитры</text>
+
+    <rect x="620" y="480" width="350" height="150" rx="16" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+    <text x="795" y="528" font-size="26" font-weight="700">HyperFrames</text>
+    <text x="795" y="562" font-size="18">Графика</text>
+    <text x="795" y="592" font-size="16" fill="#475569">Титры и анимация из HTML</text>
+
+    <rect x="180" y="680" width="840" height="90" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+    <text x="600" y="718" font-size="20" font-weight="700">Порядок работы</text>
+    <text x="600" y="748" font-size="16" fill="#334155">Тренды и аналитика, сценарий, нарезка, субтитры, графика</text>
+
+    <text x="600" y="830" font-size="18" fill="#334155">У каждого инструмента есть бесплатный старт</text>
+    <text x="600" y="860" font-size="16" fill="#475569">Piratex и vidIQ дают бесплатный тариф с лимитом запросов</text>
+  </g>
+</svg>

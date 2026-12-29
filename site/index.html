@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#0b1a45">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23b3121f'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='%23f6e2b8' font-family='serif'%3EA%3C/text%3E%3C/svg%3E">
 <link rel="preload" as="image" href="assets/advent.jpg">
-<link rel="stylesheet" href="assets/style.css?v=2">
+<link rel="stylesheet" href="assets/style.css?v=4">
 </head>
 <body>
 <main id="calendar" class="view home">
@@ -19,6 +19,23 @@
     <img class="poster-img" src="assets/advent.jpg" alt="AI Advent Calendar. 10 дней — 10 AI-подарков к Новому году. Открывай каждый день и получай полезный подарок." width="682" height="1024">
     <nav class="gifts" id="gifts" aria-label="Подарки адвент-календаря"></nav>
   </div>
+  <div class="desk">
+    <div class="desk-sky" aria-hidden="true"></div>
+    <div class="desk-main">
+      <header class="desk-head">
+        <p class="desk-kicker">AI NEW YEAR</p>
+        <h1>AI ADVENT CALENDAR</h1>
+        <p class="desk-lead">10 дней — 10 AI-подарков к Новому году</p>
+      </header>
+      <nav class="desk-gifts" id="desk-gifts" aria-label="Подарки адвент-календаря"></nav>
+      <p class="desk-foot">Открывай каждый день и получай полезный подарок</p>
+    </div>
+    <div class="desk-art">
+      <p class="desk-greet">С Новым годом! ♡</p>
+      <img class="desk-tree" src="assets/inner/tree.webp" alt="" loading="lazy">
+      <img class="desk-goat" src="assets/inner/goat.webp" alt="Козочка в красном шарфе держит подарок" width="341" height="457" loading="lazy">
+    </div>
+  </div>
 </main>
 
 <section id="gift" class="view gift" hidden>
@@ -26,8 +43,8 @@
 </section>
 
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
-<script src="assets/data.js?v=2"></script>
-<script src="assets/hero.js?v=2"></script>
-<script src="assets/app.js?v=2"></script>
+<script src="assets/data.js?v=4"></script>
+<script src="assets/hero.js?v=4"></script>
+<script src="assets/app.js?v=4"></script>
 </body>
 </html>

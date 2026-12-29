@@ -1,0 +1,17 @@
+{
+  "product": "Учебный помощник, который отвечает текстом и делает картинку к посту",
+  "paid_users": false,
+  "routes": {
+    "text": {"primary": "OpenRouter", "fallback": "Groq"},
+    "vision": {"primary": "Google AI Studio", "fallback": "OpenRouter"},
+    "image": {"primary": "fal.ai", "fallback": "Replicate"},
+    "video": {"primary": "fal.ai", "fallback": "Replicate"},
+    "audio": {"primary": "fal.ai", "fallback": "Replicate"}
+  },
+  "checks": {
+    "free_tier_limits": true,
+    "commercial_use": true,
+    "data_storage": true,
+    "model_license": true
+  }
+}

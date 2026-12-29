@@ -1,104 +1,12 @@
 {
   "day": 7,
-  "short": "5 AI-автоматизаций в n8n",
-  "title": "Забудь о рутине: 5 AI-автоматизаций, которые можно импортировать в n8n",
-  "time": "30–40 минут",
-  "summary": "Пять готовых workflow для n8n автоматизируют создание контента, сбор новостей, обработку писем, исследование компаний и работу с документами.",
+  "short": "11 бесплатных курсов по ИИ",
+  "title": "11 бесплатных курсов по ИИ и технологиям",
+  "time": "40 минут на выбор курса и первый урок",
+  "summary": "Вы выберете бесплатный курс крупной компании, начнёте первый урок и сохраните подтверждение прохождения для резюме.",
   "files": [
-    {
-      "path": "01-ai-content-factory.json",
-      "label": "AI Content Factory — workflow для n8n"
-    },
-    {
-      "path": "02-ai-news-digest.json",
-      "label": "AI News Digest — workflow для n8n"
-    },
-    {
-      "path": "03-ai-email-assistant.json",
-      "label": "AI Email Assistant — workflow для n8n"
-    },
-    {
-      "path": "04-ai-lead-researcher.json",
-      "label": "AI Lead Researcher — workflow для n8n"
-    },
-    {
-      "path": "05-ai-document-assistant.json",
-      "label": "AI Document Assistant — workflow для n8n"
-    },
-    {
-      "path": "01-ai-content-factory.svg",
-      "label": "Схема AI Content Factory"
-    },
-    {
-      "path": "02-ai-news-digest.svg",
-      "label": "Схема AI News Digest"
-    },
-    {
-      "path": "03-ai-email-assistant.svg",
-      "label": "Схема AI Email Assistant"
-    },
-    {
-      "path": "04-ai-lead-researcher.svg",
-      "label": "Схема AI Lead Researcher"
-    },
-    {
-      "path": "05-ai-document-assistant.svg",
-      "label": "Схема AI Document Assistant"
-    },
-    {
-      "path": "sample-document.pdf",
-      "label": "Пример документа PDF"
-    },
-    {
-      "path": "sample-document.docx",
-      "label": "Пример документа DOCX"
-    }
-  ],
-  "video_steps": [
-    {
-      "title": "AI Content Factory",
-      "steps": [
-        "Импортируйте JSON и подключите Telegram и OpenAI.",
-        "Укажите свой Chat ID и выберите Google Sheets или Notion.",
-        "Отправьте боту тему будущего видео.",
-        "Проверьте сохранённый сценарий Reels."
-      ]
-    },
-    {
-      "title": "AI News Digest",
-      "steps": [
-        "Импортируйте JSON и подключите OpenAI и Telegram.",
-        "Укажите Chat ID и настройте ключевые слова.",
-        "Запустите тестовый сбор новостей.",
-        "Проверьте дайджест и опубликуйте workflow."
-      ]
-    },
-    {
-      "title": "AI Email Assistant",
-      "steps": [
-        "Импортируйте JSON и подключите почту по IMAP.",
-        "Подключите OpenAI и выберите Google Sheets.",
-        "Отправьте тестовое письмо на подключённый ящик.",
-        "Проверьте черновик ответа в таблице."
-      ]
-    },
-    {
-      "title": "AI Lead Researcher",
-      "steps": [
-        "Импортируйте JSON и подключите OpenAI и Google Sheets.",
-        "Добавьте названия компаний и адреса их сайтов.",
-        "Запустите workflow вручную.",
-        "Откройте карточки компаний в таблице."
-      ]
-    },
-    {
-      "title": "AI Document Assistant",
-      "steps": [
-        "Импортируйте JSON и подключите OpenAI и Notion.",
-        "Выберите родительскую страницу базы знаний.",
-        "Загрузите PDF или DOCX через тестовую форму.",
-        "Проверьте резюме и выводы в Notion."
-      ]
-    }
+    {"path": "courses.md", "label": "Каталог 11 курсов со ссылками"},
+    {"path": "progress.md", "label": "Трекер прохождения"},
+    {"path": "courses.svg", "label": "Схема: с какого курса начать"}
   ]
 }

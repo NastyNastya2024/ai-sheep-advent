@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Три дорожки бесплатных курсов</title>
+  <desc id="desc">Курсы разделены на короткие основы ИИ, практику и более длинные программы.</desc>
+  <rect width="1200" height="720" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#0f172a">
+    <text x="600" y="52" text-anchor="middle" font-size="32" font-weight="700">11 бесплатных курсов: с чего начать</text>
+    <text x="600" y="86" text-anchor="middle" font-size="18" fill="#475569">Сначала один короткий курс, затем программа под вашу задачу</text>
+
+    <rect x="40" y="120" width="350" height="520" rx="18" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="215" y="162" text-anchor="middle" font-size="24" font-weight="700">Основы ИИ</text>
+    <text x="64" y="210" font-size="18">Google, 45 минут</text>
+    <text x="64" y="250" font-size="18">Microsoft, около 37 минут</text>
+    <text x="64" y="290" font-size="18">Salesforce, около 20 минут</text>
+    <text x="64" y="330" font-size="18">AWS, 1 час</text>
+    <text x="64" y="370" font-size="18">Simplilearn, 2 часа</text>
+    <text x="64" y="430" font-size="16" fill="#334155">Подходит, если нужно</text>
+    <text x="64" y="456" font-size="16" fill="#334155">понять генеративный ИИ</text>
+    <text x="64" y="482" font-size="16" fill="#334155">и получить первый бейдж</text>
+
+    <rect x="425" y="120" width="350" height="520" rx="18" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+    <text x="600" y="162" text-anchor="middle" font-size="24" font-weight="700">Практика</text>
+    <text x="449" y="210" font-size="18">Anthropic, около 1 часа</text>
+    <text x="449" y="250" font-size="18">Meta, 25 минут</text>
+    <text x="449" y="290" font-size="18">NVIDIA, 40 минут</text>
+    <text x="449" y="350" font-size="16" fill="#334155">Claude Code, реклама</text>
+    <text x="449" y="376" font-size="16" fill="#334155">Meta Advantage+</text>
+    <text x="449" y="402" font-size="16" fill="#334155">и сети SONiC</text>
+
+    <rect x="810" y="120" width="350" height="520" rx="18" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+    <text x="985" y="162" text-anchor="middle" font-size="24" font-weight="700">Длиннее</text>
+    <text x="834" y="210" font-size="18">Deloitte, 30–60 минут</text>
+    <text x="834" y="250" font-size="18">IBM, около 7 часов</text>
+    <text x="834" y="290" font-size="18">J.P. Morgan, 3–4 часа</text>
+    <text x="834" y="350" font-size="16" fill="#334155">Симуляции работы</text>
+    <text x="834" y="376" font-size="16" fill="#334155">и учебный план по данным</text>
+    <text x="834" y="402" font-size="16" fill="#334155">лучше проходить отдельно</text>
+  </g>
+</svg>

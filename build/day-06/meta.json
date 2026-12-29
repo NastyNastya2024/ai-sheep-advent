@@ -1,33 +1,13 @@
 {
   "day": 6,
-  "short": "Готовый CLAUDE.md",
-  "title": "Файл, который научит Claude Code понимать твой проект",
-  "time": "10 минут",
-  "summary": "Создайте CLAUDE.md для своего проекта и проверьте, что Claude Code учитывает его правила.",
+  "short": "5 API-платформ для нейросетей",
+  "title": "5 платформ, чтобы подключать нейросети через API",
+  "time": "40 минут",
+  "summary": "Вы разделите задачи продукта между пятью API-платформами, назначите резерв и проверите лимиты, лицензию и коммерческое использование.",
   "files": [
-    {
-      "path": "CLAUDE.react-typescript.md",
-      "label": "Шаблон CLAUDE.md — React + TypeScript"
-    },
-    {
-      "path": "CLAUDE.nextjs.md",
-      "label": "Шаблон CLAUDE.md — Next.js"
-    },
-    {
-      "path": "CLAUDE.python-fastapi.md",
-      "label": "Шаблон CLAUDE.md — Python + FastAPI"
-    },
-    {
-      "path": "CLAUDE.postgresql.md",
-      "label": "Шаблон CLAUDE.md — Проект с PostgreSQL"
-    },
-    {
-      "path": "instructions.md",
-      "label": "Инструкция по использованию шаблонов"
-    },
-    {
-      "path": "claude-md-scopes.svg",
-      "label": "Схема уровней инструкций CLAUDE.md"
-    }
+    {"path": "platforms.md", "label": "Описание пяти платформ и трёх запасных"},
+    {"path": "sample-plan.json", "label": "Пример плана подключения"},
+    {"path": "plan.py", "label": "Проверка плана подключения"},
+    {"path": "architecture.svg", "label": "Схема основного API и резерва"}
   ]
 }

@@ -1,57 +1,28 @@
 {
   "day": 2,
-  "short": "10 готовых Skills для Claude Code",
-  "title": "Преврати Claude Code в команду разработчиков",
-  "time": "35 минут",
-  "summary": "Вы установите готовые навыки Claude Code и выполните исправление ошибок, тестирование и документирование проекта с помощью специализированных инструкций.",
+  "short": "GEO и SEO оптимизация",
+  "title": "Аудит сайта для поиска и AI-ответов",
+  "time": "40 минут",
+  "summary": "Вы установите навыки GEO и SEO, проверите учебный сайт и получите отчёт с приоритетом исправлений.",
   "files": [
-    {
-      "path": "frontend-designer/SKILL.md",
-      "label": "Frontend Designer — Создаёт современные адаптивные интерфейсы"
-    },
-    {
-      "path": "code-reviewer/SKILL.md",
-      "label": "Code Reviewer — Проверяет качество кода и находит риски"
-    },
-    {
-      "path": "debugger/SKILL.md",
-      "label": "Debugger — Находит и исправляет ошибки"
-    },
-    {
-      "path": "refactoring/SKILL.md",
-      "label": "Refactoring — Улучшает архитектуру и структуру кода"
-    },
-    {
-      "path": "api-builder/SKILL.md",
-      "label": "API Builder — Разрабатывает API и интеграции"
-    },
-    {
-      "path": "test-writer/SKILL.md",
-      "label": "Test Writer — Пишет и запускает автоматические тесты"
-    },
-    {
-      "path": "seo-specialist/SKILL.md",
-      "label": "SEO Specialist — Улучшает поисковую оптимизацию страниц"
-    },
-    {
-      "path": "performance-auditor/SKILL.md",
-      "label": "Performance Auditor — Находит и устраняет причины медленной работы"
-    },
-    {
-      "path": "database-designer/SKILL.md",
-      "label": "Database Designer — Проектирует базы данных и миграции"
-    },
-    {
-      "path": "documentation-writer/SKILL.md",
-      "label": "Documentation Writer — Пишет точную документацию проекта"
-    },
-    {
-      "path": "installation.md",
-      "label": "Инструкция по установке"
-    },
-    {
-      "path": "practice/pricing.py",
-      "label": "Учебный скрипт для практики"
-    }
+    {"path": "master-geo-aeo-audit/SKILL.md", "label": "Главный навык аудита"},
+    {"path": "website-crawler-audit/SKILL.md", "label": "Обход страниц сайта"},
+    {"path": "technical-seo-audit/SKILL.md", "label": "Технический SEO-аудит"},
+    {"path": "llm-crawler-optimizer/SKILL.md", "label": "Доступ AI-краулеров"},
+    {"path": "structured-data-optimizer/SKILL.md", "label": "Проверка JSON-LD"},
+    {"path": "answer-first-content/SKILL.md", "label": "Прямой ответ на странице"},
+    {"path": "geo-entity-optimization/SKILL.md", "label": "Сущности бренда"},
+    {"path": "ai-citation-optimizer/SKILL.md", "label": "Пригодность текста для цитаты"},
+    {"path": "content-gap-analyzer/SKILL.md", "label": "Пробелы в контенте"},
+    {"path": "internal-linking-optimizer/SKILL.md", "label": "Внутренняя перелинковка"},
+    {"path": "authority-trust-audit/SKILL.md", "label": "Доверие и сведения о компании"},
+    {"path": "geo-visibility-audit/SKILL.md", "label": "Видимость бренда в AI-ответах"},
+    {"path": "ai-search-visibility-tracker/SKILL.md", "label": "Повторный мониторинг видимости"},
+    {"path": "audit.py", "label": "Скрипт автоматической проверки"},
+    {"path": "practice-site/index.html", "label": "Учебный сайт: главная"},
+    {"path": "practice-site/about.html", "label": "Учебный сайт: о нас"},
+    {"path": "practice-site/robots.txt", "label": "Учебный сайт: robots.txt"},
+    {"path": "installation.md", "label": "Инструкция по установке"},
+    {"path": "report-template.md", "label": "Шаблон отчёта"}
   ]
 }
